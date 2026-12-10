@@ -1,0 +1,17 @@
+=== DEPTH INFY @ 09:15:04 | LTP 1500.50 | ACTIVE ===
+BIDS (price,qty,orders)
+  (empty)
+ASKS (price,qty,orders)
+  1500.50,200,1
+
+=== DEPTH ITC @ 09:32:00 | LTP 473.00 | HALTED ===
+BIDS (price,qty,orders)
+  473.00,70,1
+ASKS (price,qty,orders)
+  472.00,20,1
+
+=== DEPTH ITC @ 09:45:10 | LTP 473.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  473.00,50,1
+ASKS (price,qty,orders)
+  (empty)

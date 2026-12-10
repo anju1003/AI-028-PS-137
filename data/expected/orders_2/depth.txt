@@ -1,0 +1,184 @@
+=== DEPTH INFY @ 09:16:20 | LTP 1500.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  (empty)
+ASKS (price,qty,orders)
+  (empty)
+
+=== DEPTH TCS @ 09:17:47 | LTP 3800.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  (empty)
+ASKS (price,qty,orders)
+  3762.25,6,1
+
+=== DEPTH ICICIBANK @ 09:21:25 | LTP 1100.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  (empty)
+ASKS (price,qty,orders)
+  (empty)
+
+=== DEPTH ITC @ 09:23:51 | LTP 430.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  (empty)
+ASKS (price,qty,orders)
+  424.35,110,1
+  430.85,160,1
+
+=== DEPTH HDFCBANK @ 09:26:07 | LTP 1660.65 | ACTIVE ===
+BIDS (price,qty,orders)
+  1617.55,20,1
+ASKS (price,qty,orders)
+  1664.25,12,1
+  1683.00,3,1
+  1716.00,3,1
+  1749.00,3,1
+  1782.00,3,1
+  1815.00,3,1
+
+=== DEPTH ICICIBANK @ 09:27:59 | LTP 1100.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  1107.70,4,1
+ASKS (price,qty,orders)
+  1119.00,16,1
+
+=== DEPTH RELIANCE @ 09:37:41 | LTP 2544.30 | ACTIVE ===
+BIDS (price,qty,orders)
+  2471.75,8,1
+  2467.30,12,1
+ASKS (price,qty,orders)
+  2473.15,6,1
+
+=== DEPTH SUZLON @ 09:51:41 | LTP 54.90 | ACTIVE ===
+BIDS (price,qty,orders)
+  55.95,50,1
+  54.60,50,1
+  54.40,120,1
+ASKS (price,qty,orders)
+  (empty)
+
+=== DEPTH TATAMOTORS @ 09:53:44 | LTP 955.95 | ACTIVE ===
+BIDS (price,qty,orders)
+  950.40,9,1
+  944.55,12,1
+  938.90,15,1
+  931.20,19,1
+ASKS (price,qty,orders)
+  955.95,1,1
+  966.90,2,1
+
+=== DEPTH INFY @ 09:56:54 | LTP 1500.00 | ACTIVE ===
+BIDS (price,qty,orders)
+  1508.25,6,1
+  1506.95,8,1
+  1505.15,8,1
+  1502.25,20,1
+  1495.30,16,1
+  1493.50,5,1
+  1474.65,17,1
+ASKS (price,qty,orders)
+  1525.50,10,1
+
+=== DEPTH ITC @ 09:59:14 | LTP 473.00 | HALTED ===
+BIDS (price,qty,orders)
+  473.00,90,1
+ASKS (price,qty,orders)
+  473.00,30,1
+
+=== DEPTH YESBANK @ 10:01:34 | LTP 22.20 | ACTIVE ===
+BIDS (price,qty,orders)
+  22.20,60,1
+ASKS (price,qty,orders)
+  22.45,280,2
+  22.65,120,1
+  22.95,130,1
+
+=== DEPTH TATAMOTORS @ 10:04:21 | LTP 944.55 | ACTIVE ===
+BIDS (price,qty,orders)
+  944.55,3,1
+  938.90,15,1
+  931.20,19,1
+ASKS (price,qty,orders)
+  955.95,1,1
+  966.90,2,1
+
+=== DEPTH YESBANK @ 10:16:35 | LTP 22.45 | ACTIVE ===
+BIDS (price,qty,orders)
+  22.20,60,1
+  22.15,70,1
+ASKS (price,qty,orders)
+  22.55,30,1
+  22.60,80,2
+  22.65,150,2
+  22.70,30,1
+  22.75,30,1
+  22.85,160,1
+  22.95,160,2
+
+=== DEPTH SUZLON @ 10:19:00 | LTP 54.40 | ACTIVE ===
+BIDS (price,qty,orders)
+  54.40,80,1
+  54.15,200,1
+ASKS (price,qty,orders)
+  55.15,70,1
+  56.00,150,1
+
+=== DEPTH TCS @ 10:25:25 | LTP 3823.30 | ACTIVE ===
+BIDS (price,qty,orders)
+  3858.25,8,1
+  3842.90,6,1
+  3839.10,12,1
+  3808.75,8,1
+  3796.95,20,1
+  3788.00,13,1
+  3777.55,3,1
+  3771.65,15,1
+  3765.70,18,1
+  3756.45,6,1
+  3747.30,20,1
+  3745.05,18,1
+  3740.20,17,1
+ASKS (price,qty,orders)
+  (empty)
+
+=== DEPTH SBIN @ 10:39:46 | LTP 785.25 | ACTIVE ===
+BIDS (price,qty,orders)
+  767.55,15,1
+ASKS (price,qty,orders)
+  781.05,45,1
+  790.55,15,1
+  793.05,5,1
+  795.15,5,1
+  795.50,100,1
+  811.20,15,1
+  826.80,15,1
+  842.40,15,1
+  858.00,15,1
+
+=== DEPTH TCS @ 10:39:54 | LTP 3990.00 | HALTED ===
+BIDS (price,qty,orders)
+  3990.00,108,3
+  3866.95,18,1
+  3858.25,5,1
+  3842.90,6,1
+  3839.10,12,1
+  3819.90,17,1
+  3808.75,8,1
+  3796.95,20,1
+  3795.40,16,1
+  3792.35,18,1
+  3790.75,2,1
+  3788.00,13,1
+  3777.55,3,1
+  3771.65,15,1
+  3765.70,18,1
+  3756.45,6,1
+  3747.30,20,1
+  3745.05,18,1
+  3740.20,17,1
+ASKS (price,qty,orders)
+  3836.15,18,1
+  3838.00,6,2
+  3863.95,18,1
+  3876.00,6,2
+  3914.00,6,2
+  3952.00,6,2
+  3990.00,6,2

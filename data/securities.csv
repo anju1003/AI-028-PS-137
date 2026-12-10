@@ -1,0 +1,11 @@
+symbol,name,prev_close,tick_size,band_pct,market_lot
+RELIANCE,Reliance Industries,2500.00,0.05,10,1
+TCS,Tata Consultancy Services,3800.00,0.05,5,1
+INFY,Infosys,1500.00,0.05,10,1
+HDFCBANK,HDFC Bank,1650.00,0.05,10,1
+ICICIBANK,ICICI Bank,1100.00,0.05,5,1
+SBIN,State Bank of India,780.00,0.05,10,5
+ITC,ITC Ltd,430.00,0.05,10,10
+TATAMOTORS,Tata Motors,950.00,0.05,20,1
+SUZLON,Suzlon Energy,55.00,0.05,20,10
+YESBANK,Yes Bank,22.50,0.05,2,10
