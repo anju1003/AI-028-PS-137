@@ -57,9 +57,6 @@ Every rule ID has at least one `test_brNN_*` test.
 
 ## Demo video
 
-`docs/demo_video.mp4` (5:00, captioned, generated from real engine output by `scripts/make_demo_video.py`).
-Hosted link for submission: **<PASTE YOUR GOOGLE DRIVE / YOUTUBE (unlisted) LINK HERE>**
-
 ## Status
 
 All core requirements and all 7 edge cases from the brief are implemented and tested. Not implemented
