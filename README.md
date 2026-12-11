@@ -209,10 +209,9 @@ python -m pytest
 | `VIVA_PREP.md` | Technical viva preparation |
 | `PROJECT_PLAN.md` | Four-week project plan |
 | `SUBMISSION_CHECKLIST.md` | Capstone submission checklist |
-| `docs/demo_video.mp4` | Five-minute, captioned, silent project demonstration |
 
-The video file is included in the repository under `docs/demo_video.mp4`. If the submission portal or email requires a hosted video URL, upload this exact file to an accessible Drive/YouTube (unlisted) location and add that share URL to the submission message.
-
+## Demo video
+Demo Video Drive Link:- https://drive.google.com/file/d/1Iigt8u_jf5nHuMd-cYUiTpYaUNPRQ5dV/view?usp=sharing
 ## 10. Scope and limitations
 
 The required core matching-engine flows and the seven edge cases listed in the assignment brief have corresponding implementation and tests in this project. The optional stretch goals **pre-open call auction** and **good-till-date (GTD) orders** are not implemented.
