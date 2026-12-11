@@ -47,7 +47,7 @@ DEPTH  ,ts,symbol
 | `tests/` | `test_business_rules.py` (BR-01..BR-22), `test_invariants.py`, `test_expected_output.py`, `test_cli.py` | all (see design doc) |
 | `data/` | `securities.csv` (10 securities), `orders_1..4.txt` (generated, 300-1500 cmds), `demo_edge_cases.txt` | Ann Liya |
 | `scripts/` | `generate_sample_data.py`, `build_design_doc.py` | Ann Liya |
-| `docs/design_document.pdf` | glossary, class + state diagrams, BR register, ownership | all |
+| `design-document.pdf` | glossary, class + state diagrams, BR register, ownership | all |
 | `DECISION_LOG.md`, `VIVA_PREP.md`, `DEMO_SCRIPT.md` | decision log, viva notes, demo-video script | all |
 
 ## Business rules
