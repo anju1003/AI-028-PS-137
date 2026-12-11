@@ -166,8 +166,8 @@ AI-028-PS-137/
 │   └── expected/          # Project regression baselines
 ├── scripts/               # Data and document/demo generation scripts
 ├── docs/
-│   ├── design_document.pdf
-│   ├── project_summary.pdf
+│   ├── design-document.pdf
+│   ├── project-summary.pdf
 │   └── demo_video.mp4
 ├── DECISION_LOG.md
 ├── PROJECT_PLAN.md
@@ -200,8 +200,8 @@ python -m pytest
 
 | File | Purpose |
 |---|---|
-| `docs/design_document.pdf` | Glossary, architecture and class/state diagrams, BR-01–BR-22 register, edge-case matrix, and module ownership |
-| `docs/project_summary.pdf` | One-page project summary |
+| `docs/design-document.pdf` | Glossary, architecture and class/state diagrams, BR-01–BR-22 register, edge-case matrix, and module ownership |
+| `docs/project-summary.pdf` | One-page project summary |
 | `DECISION_LOG.md` | 18 recorded design and implementation decisions |
 | `PROJECT_PLAN.md` | Four-week project plan |
 | `SUBMISSION_CHECKLIST.md` | Capstone submission checklist |
