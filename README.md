@@ -170,8 +170,6 @@ AI-028-PS-137/
 │   ├── project_summary.pdf
 │   └── demo_video.mp4
 ├── DECISION_LOG.md
-├── DEMO_SCRIPT.md
-├── VIVA_PREP.md
 ├── PROJECT_PLAN.md
 ├── SUBMISSION_CHECKLIST.md
 ├── requirements.txt
@@ -205,8 +203,6 @@ python -m pytest
 | `docs/design_document.pdf` | Glossary, architecture and class/state diagrams, BR-01–BR-22 register, edge-case matrix, and module ownership |
 | `docs/project_summary.pdf` | One-page project summary |
 | `DECISION_LOG.md` | 18 recorded design and implementation decisions |
-| `DEMO_SCRIPT.md` | Suggested five-minute demonstration sequence |
-| `VIVA_PREP.md` | Technical viva preparation |
 | `PROJECT_PLAN.md` | Four-week project plan |
 | `SUBMISSION_CHECKLIST.md` | Capstone submission checklist |
 
